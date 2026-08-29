@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Make changes to the rectangle</title>
+    <style>
+        h2 {
+            text-align: center;
+        }
+        .rectangle {
+            border: 1px solid black;
+            width: 200px;
+            height: 200px;
+            margin: auto;
+        }
+        .buttons {
+            padding: 20px;
+            width: 200px;
+            margin: auto;
+            text-align: center;
+        }
+    </style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Make changes to the rectangle</h2>
+
+    <div class="rectangle"></div>
+
+    <div class="button">
+        <button onclick="changeToCircle()">Make circle</button>
+        <button onclick="hideReact()">Hide</button>
+        <button onclick="showReact()">Show</button>
+    </div>
+
+    <script>
+        let div = document.querySelector(".rectangle");
+
+        function changeToCircle() {
+            div.style.borderRadius = "50%";
+        }
+
+        function hideReact() {
+            div.style.borderRadius = "none";
+        }
+
+        function showReact() {
+            div.style.borderRadius = "block";
+        }
+
+        div.onmouseenter = function () {
+            div.style.background = "red";
+        };
+
+        div.onmouseleave = function () {
+            div.style.background = "transparent";
+        };
+    </script>
+    
+</body>
+</html>
